@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://snow-website-tawny.vercel.app/sitemap.xml
